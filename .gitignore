@@ -1,1 +1,14 @@
+# Compiled executables
 *.out
+
+# Object files
+*.o
+
+# Static libraries
+*.a
+
+# Shared libraries
+*.so
+
+# Build directories
+build/
